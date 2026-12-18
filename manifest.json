@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "QuietFeed для X",
+  "version": "1.1.1",
+  "description": "Скрывает рекламные посты в ленте X прямо в браузере.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*"
+      ],
+      "css": [
+        "feed.css"
+      ],
+      "js": [
+        "feed.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "24": "icon24.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "64": "icon64.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_title": "QuietFeed для X",
+    "default_icon": {
+      "16": "icon16.png",
+      "24": "icon24.png",
+      "32": "icon32.png",
+      "48": "icon48.png",
+      "64": "icon64.png",
+      "128": "icon128.png"
+    },
+    "default_popup": "popup.html"
+  }
+}

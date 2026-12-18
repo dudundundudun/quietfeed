@@ -1,0 +1,10 @@
+[data-quietfeed-ad] {
+  display: none !important;
+}
+
+/* Keep a measurable row for the virtualized timeline. */
+[data-testid="cellInnerDiv"]:has([data-quietfeed-ad]):not(:has(article:not([data-quietfeed-ad]))) {
+  min-height: 1px !important;
+  border-block: 0 !important;
+}
+
